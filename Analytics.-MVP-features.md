@@ -41,6 +41,4 @@ Below will be a brief description of main features which our MVP must provide to
 
 ***
 
-> Page discussion.
-
-
+> Page [discussion](https://github.com/fenya123/bingin/discussions/1).
