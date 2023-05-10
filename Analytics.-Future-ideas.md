@@ -42,3 +42,7 @@ Bingin is an online art gallery where everyone can share their artwork, rate and
 
 
 P.S. We may want to use our own currency instead of payment methods? Like Steam: users pay money to purchase in-app currency that they exchange for things.
+
+***
+
+> Link to the [discussion](https://github.com/fenya123/bingin/discussions/2).
