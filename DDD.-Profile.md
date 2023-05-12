@@ -16,3 +16,7 @@ Required attribute of **Profile** entity. It is used to keep verbose public avai
 ### Description
 
 Required attribute of **Profile** entity. It is used to keep **User's Profile** description which is available to any other user in the system. It is a string from 1 to 1000 characters long. Any characters are available.
+
+***
+
+> Link to the [discussion](https://github.com/fenya123/bingin/discussions/4).
