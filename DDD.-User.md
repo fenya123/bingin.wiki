@@ -50,4 +50,4 @@ It is a string containing generated unique uuid4.
 
 ***
 
-Link to the [discussion](https://github.com/fenya123/bingin/discussions/3).
+> Link to the [discussion](https://github.com/fenya123/bingin/discussions/3).
