@@ -19,7 +19,7 @@ Below will be a brief description of main features which our MVP must provide to
    For the MVP we can provide users an ability to add following information to their profiles: "Avatar", "Name", "Description".
 
 
-3. **Artwork**
+3. **[Artwork](https://github.com/fenya123/bingin/wiki/DDD.-Artwork)**
 
    The platform is supposed to be a place where artists can share their work, so we need to provide them an ability to store and share their artworks.
 
