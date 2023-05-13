@@ -17,3 +17,6 @@ Optional attribute of **Artwork** entity. It is used to keep **User** provided d
 
 Required attribute of **Artwork** entity. It is used to store image file of the **Artwork**  made by some **User**. File should be an image in one of the following formats: png, jpg, jpeg. Image size should not be greater than 10Mb.
 
+***
+
+> Link to the [discussion](https://github.com/fenya123/bingin/discussions/5).
