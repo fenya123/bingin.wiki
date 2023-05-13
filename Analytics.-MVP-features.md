@@ -5,14 +5,14 @@ The main idea behind this application is sharing artworks. So the core of the ap
 Below will be a brief description of main features which our MVP must provide to be considered a Minimum Viable Product.
 
 
-1. **[User](https://github.com/fenya123/bingin/wiki/DDD.-User-and-Profile)**
+1. **[User](https://github.com/fenya123/bingin/wiki/DDD.-User)**
 
    Almost any usage scenario will require a user to be identified in the system. It will allow clients to work from their name, have its own content, bookmarks, preferences and so on.
 
    For the MVP we can provide a simple authorization via login/password pairs. Each user will be uniquely identified by the login.
 
 
-2. **[Profile](https://github.com/fenya123/bingin/wiki/DDD.-User-and-Profile#profile)**
+2. **[Profile](https://github.com/fenya123/bingin/wiki/DDD.-Profile)**
 
    Each user should have its own profile which will contain some information about the person who owns this profile and its own bookmarks and favourites as well.
 
