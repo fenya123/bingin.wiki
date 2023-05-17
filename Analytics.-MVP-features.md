@@ -39,6 +39,10 @@ Below will be a brief description of main features which our MVP must provide to
 
    Searching by name or login can be enough for MVP.
 
+6. **Feed**. 
+
+Since core functionality of our service is sharing artworks and following artists, there should be a convenient way to see updates from followed artists. Feed page will contain a list of all recently uploaded artworks from user's favourite artists.
+
 ***
 
 > Link to the page [discussion](https://github.com/fenya123/bingin/discussions/1).
