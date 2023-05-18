@@ -26,7 +26,7 @@ Below will be a brief description of main features which our MVP must provide to
    As a part of MVP we can implement simple file store/load processing to the artworks. Artworks will be visible for everyone in the artist's profile. Artist will have an ability to add new artworks to its own profile.
 
 
-4. **Follower**
+4. **[Follower](https://github.com/fenya123/bingin/wiki/DDD.-Follower)**
 
    The platform will also provide an ability to follow (and probably subscribe to) the favourite artists to keep track of their work for anyone who is interested in it.
 
