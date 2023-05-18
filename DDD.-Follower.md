@@ -17,3 +17,7 @@ Required attribute of the **Follower** object. It contains a link to the existin
 ### Followee
 
 Required attribute of the **Follower** object. It contains a link to the existing **User** which is considered as a "followee", in other words - who is followed by the "follower" **User**.
+
+***
+
+> Link to the [discussion](https://github.com/fenya123/bingin/discussions/6).
