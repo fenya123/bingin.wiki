@@ -9,7 +9,7 @@ Optional attribute of **Profile** entity. It is used to store, update and displa
 
 ### Username
 
-Required attribute of **Profile** entity. It is used to keep **User's** profile name and has to be unique across the system. This name looks like an alias, for example `john_doe` or `great_artist95`. It is a string from 1 to 30 characters long. Available characters are: `a-z`, `_`, `0-9`. Username should start with a letter, and cannot contain uppercase letters.
+Required attribute of **Profile** entity. It is used to keep **User's** profile name and serve as a public identifier for the **User** on the platform. It has to be unique across the system. This name looks like an alias, for example `john_doe` or `great_artist95`. It is a string from 1 to 30 characters long. Available characters are: `a-z`, `_`, `0-9`. Username should start with a letter, and cannot contain uppercase letters.
 
 ### Info
 
