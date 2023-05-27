@@ -3,16 +3,9 @@
 DDD Entity to identify a person and do actions from its name in the system. Attributes of the **User** is not visible to any other **User** in the system.
 
 
-### Login
-
-Required attribute of **User** entity. Each **User's Login** should be unique in the system to identify each possible **User**. **Login** used only for authentication/authorization and not visible inside the system except the URL to the **User's Profile**.
-
-It is a string from 1 to 50 characters long. Available characters are: `A-Z`, `a-z`, `0-9`, `-`, `_`. **Login** should start with a letter.
-
-
 ### Email
 
-Required attribute of **User** entity. It will be used to interact with the **User** outside of the system. For example, account activation, password reset, security issues and so on. **User's Email** is not visible to the other **Users** of the system.
+Required attribute of **User** entity. **User** will use it's email for registration and authentication on the platform. **User's Email** is not visible to the other **Users** of the system.
 
 It is a string from 5 to 200 characters long. Available characters are: `A-Z`, `a-z`, `0-9`, `-`, `_`, `.`. If we suppose that `A`, `B` and `C` is an arbitrary number of available characters more than zero, then email should match the following pattern `A@B.C`. And each of these parts - `A`, `B`, `C` - should start with a letter.
 
