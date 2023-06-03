@@ -17,7 +17,7 @@ Required attribute of **Profile** entity. It is used to keep **User's** profile 
 
 ### Info
 
-Required attribute of **Profile** entity. It is used to keep short public available info about **User's Profile**. For example "John Doe" or "i dont care". It is a string from 1 to 100 characters long. Available character are: `A-Z`, `a-z`, `'`, ` `, `-`, `.`, `(`, `)`.
+Optional attribute of **Profile** entity. It is used to keep short public available info about **User's Profile**. For example "John Doe" or "i dont care". It is a string from 1 to 100 characters long. Available character are: `A-Z`, `a-z`, `'`, ` `, `-`, `.`, `(`, `)`.
 
 
 ### Description
