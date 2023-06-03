@@ -20,7 +20,7 @@ Required attribute of **Post** entity. It is used to store full-size image file 
 
 ### Preview
 
-Required attribute of **Post** entity. It is used to store a compressed image of **Post File**. This file will be used to display image on the platform. File should be an image in one of the following formats: png, jpg, jpeg. Image size should not be greater than 200Mb.
+Required attribute of **Post** entity. It is used to store a compressed image of **Post File**. This file will be used to display image on the platform. File should be an image in one of the following formats: png, jpg, jpeg. Image size should not be greater than 10Mb.
 
 
 ***
