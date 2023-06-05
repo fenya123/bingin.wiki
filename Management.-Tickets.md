@@ -1,5 +1,7 @@
 ## Ticket types
 
+_Each ticket defined for this project should have one of the following types._
+
 ### Story
 
 Ticket defining **what we want to be implemented** from someone's point of view, like Customer, Architect, Frontend/Backend engineer.
