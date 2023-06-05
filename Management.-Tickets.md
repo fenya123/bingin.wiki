@@ -2,23 +2,23 @@
 
 ### Story
 
-Ticket defining what we want to be implemented from someone's point of view, like Customer, Architect, Frontend/Backend engineer.
+Ticket defining **what we want to be implemented** from someone's point of view, like Customer, Architect, Frontend/Backend engineer.
 
 ### Task
 
-Ticket linked to the Story which is defining what we need to do in order to meet goals defined in the Story. Each Story might have more than one Task attached if it requires work which doesn't fit into one Task *ticket.
+Ticket linked to the Story which is defining **what we need to do** in order to meet goals defined in the Story. Each Story might have more than one Task attached if it requires work which doesn't fit into one Task *ticket.
 
 ### Bug
 
-Ticket linked to the already finished Story defining what exactly doesn't work as expected from point of view of the related Story.
+Ticket linked to the already finished Story defining **what exactly doesn't work** as expected from point of view of the related Story.
 
 ### Fix
 
-Ticket linked to the Bug defining a fix is needed to be done. Each Bug might have more than one Fix attached if it requires work which doesn't fit into one Fix ticket.
+Ticket linked to the Bug defining **what exactly we need to fix**. Each Bug might have more than one Fix attached if it requires work which doesn't fit into one Fix ticket.
 
 ### Quickfix
 
-Ticket linked to the Task definig some issue introduced by the Task which doesn't observable from the point of view of the related Story, or if Story is still in progress. Each Task can have more than one Quickfix attached if it requires more than one quickfix.
+Ticket linked to the Task defining **a fix for some issue introduced by some Task** which doesn't observable from the point of view of the related Story, or if Story is still in progress. Each Task can have more than one Quickfix attached if it requires more than one quickfix.
 
 ## Ticket relationships
 
