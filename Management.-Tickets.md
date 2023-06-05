@@ -43,3 +43,7 @@ The following diagram defines the ticket relationships to its children:
 It means that, for example, if you've created a Bug ticket, then you need to add a link to this Bug in the corresponding Story ticket description.
 
 Or if you've created a Fix ticket, then you need to add a link to this Fix in the corresponding Bug ticket description.
+
+***
+
+> Link to the [discussion](https://github.com/fenya123/bingin/wiki/Management.-Tickets).
