@@ -46,4 +46,4 @@ Or if you've created a Fix ticket, then you need to add a link to this Fix in th
 
 ***
 
-> Link to the [discussion](https://github.com/fenya123/bingin/wiki/Management.-Tickets).
+> Link to the [discussion](https://github.com/fenya123/bingin/discussions/7).
