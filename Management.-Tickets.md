@@ -1,7 +1,5 @@
 ## Ticket types
 
-_Each ticket defined for this project should have one of the following types._
-
 ### Story
 
 Ticket defining **what we want to be implemented** from someone's point of view, like Customer, Architect, Frontend/Backend engineer.
@@ -21,6 +19,12 @@ Ticket linked to the Bug defining **what exactly we need to fix**. Each Bug migh
 ### Quickfix
 
 Ticket linked to the Task defining **a fix for some issue introduced by some Task** which doesn't observable from the point of view of the related Story, or if Story is still in progress. Each Task can have more than one Quickfix attached if it requires more than one quickfix.
+
+***
+
+Stories and Bugs should be created in general Bingin repository. Tasks, Fixes and Quickfixes should be created in the according backend or frontend repository.
+
+***
 
 ## Ticket relationships
 
