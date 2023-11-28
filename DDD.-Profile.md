@@ -22,7 +22,7 @@ Optional attribute of **Profile** entity. It is used to keep short public availa
 
 ### Description
 
-Required attribute of **Profile** entity. It is used to keep **User's Profile** verbose description which is available to any other user in the system. It is a string from 1 to 1000 characters long. Any characters are available.
+Optional attribute of **Profile** entity. It is used to keep **User's Profile** verbose description which is available to any other user in the system. It is a string from 1 to 1000 characters long. Any characters are available.
 
 ***
 
