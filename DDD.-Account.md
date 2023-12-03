@@ -3,6 +3,9 @@
 DDD Entity to identify a person and perform actions from its name within the system. Attributes of the **Account** is not visible to any other **Account** in the system.
 
 
+In some DDD descriptions the word "Account" has the same meaning as "Account owner".
+
+
 ### Email
 
 Required attribute of **Account** entity. **Account** will use it's email for registration and authentication on the platform. **Account's Email** is not visible to the other **Accounts** of the system.
