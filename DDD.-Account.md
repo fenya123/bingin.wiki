@@ -18,7 +18,7 @@ It is a string from 5 to 200 characters long. Available characters are: `A-Z`, `
 
 Short-living DDD value-object. It should be used only to accept and validate input from the user. **Password** is not stored and not used anywhere else in the system. The only **Password hash** is stored and used.
 
-It is a string from 8 to 500 characters long. Available chararacter are: all ASCII characters.
+It is a string from 8 to 500 characters long. All character are available.
 
 
 ### Password Hash
